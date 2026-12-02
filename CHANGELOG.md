@@ -4,6 +4,9 @@ All notable changes to this project should be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- README now opens with the problem the wrapper solves (isolating the agent's file access and its auth and session history per workspace) and who it is for; the stability statement follows.
+
 ## [0.2.3] - 2026-10-25
 
 ### Fixed

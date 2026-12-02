@@ -1,8 +1,8 @@
 # opencode-sandbox
 
-A small Bash wrapper for running [OpenCode](https://opencode.ai) in Docker, with the current directory as the workspace.
+An AI coding agent started directly on your machine can see your whole home directory, and its login and session history end up in one place shared by every project. `opencode-sandbox` is a small Bash wrapper that runs [OpenCode](https://opencode.ai) in a Docker container instead: the container sees the current workspace and a separate state directory for that workspace (auth, session history), and nothing else of the host's files. It is for anyone who wants to try OpenCode on a project without giving it the rest of their disk or mixing projects' sessions.
 
-This version is intentionally focused on a stable core: the TUI starts reliably, `run` works, OpenCode arguments are passed through, and there are no experimental modes in the default setup.
+It is intentionally focused on a stable core: the TUI starts reliably, `run` works, OpenCode arguments are passed through, and there are no experimental modes in the default setup.
 
 ## Key features
 
